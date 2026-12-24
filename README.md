@@ -1,8 +1,31 @@
 # Halo, saya William
 
-Saya membuat proyek machine learning dengan Python yang mengangkat budaya Indonesia. Ketiganya bisa langsung dicoba di browser.
+Saya membuat proyek machine learning dengan Python tentang budaya dan ekonomi Indonesia. Semuanya bisa langsung dicoba di browser.
 
-*Machine learning projects in Python, inspired by Indonesian culture. Each one runs live in your browser.*
+*Machine learning projects in Python, about Indonesian culture and economics. Each one runs live in your browser.*
+
+### Ekonomi
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://william88-coder.github.io/warung-sebelah/"><img src="gambar/warung-sebelah.jpg" alt="Demo Warung Sebelah: dua warung es teh dengan harga yang dipasang AI"></a>
+<h3>Warung Sebelah</h3>
+<p>Dua AI penjual es teh belajar menentukan harga sendiri. Tanpa pernah berkomunikasi, mereka kompak menahan harga tinggi dan biasanya membalas kalau ada yang banting harga.</p>
+<p>Reinforcement learning, NumPy</p>
+<p><a href="https://william88-coder.github.io/warung-sebelah/">Coba demo</a><br><a href="https://github.com/William88-coder/warung-sebelah">Lihat kode</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://william88-coder.github.io/sidik-jari-emiten/"><img src="gambar/sidik-jari-emiten.jpg" alt="Demo Sidik Jari Emiten: rasio keuangan perusahaan digambar sebagai sidik jari"></a>
+<h3>Sidik Jari Emiten</h3>
+<p>Mengenali 47% dari 804 perusahaan di Bursa Efek Indonesia setahun kemudian, hanya dari delapan rasio keuangannya. Tebakan acak: 0,1%.</p>
+<p>Metric learning, scikit-learn, pandas</p>
+<p><a href="https://william88-coder.github.io/sidik-jari-emiten/">Coba demo</a><br><a href="https://github.com/William88-coder/sidik-jari-emiten">Lihat kode</a></p>
+</td>
+</tr>
+</table>
+
+### Budaya
 
 <table>
 <tr>
