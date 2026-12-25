@@ -23,6 +23,22 @@ Saya membuat proyek machine learning dengan Python tentang budaya dan ekonomi In
 <p><a href="https://william88-coder.github.io/sidik-jari-emiten/">Coba demo</a><br><a href="https://github.com/William88-coder/sidik-jari-emiten">Lihat kode</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://william88-coder.github.io/menteri-pajak/"><img src="gambar/menteri-pajak.jpg" alt="Demo Menteri Pajak: barisan warga yang tingginya sebanding dengan uang yang dibawa pulang"></a>
+<h3>Menteri Pajak</h3>
+<p>Susun tarif pajak, lihat kelompok mana yang untung dan rugi, lalu bandingkan dengan tarif buatan AI. AI meraih 99,99% dari hasil terbaik di 200 ekonomi buatan yang baru baginya.</p>
+<p>Jaringan saraf dari nol, NumPy</p>
+<p><a href="https://william88-coder.github.io/menteri-pajak/">Coba demo</a><br><a href="https://github.com/William88-coder/menteri-pajak">Lihat kode</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://william88-coder.github.io/kembaran-waktu/"><img src="gambar/kembaran-waktu.jpg" alt="Demo Kembaran Waktu: Indonesia 2024 mirip Makedonia Utara 1996"></a>
+<h3>Kembaran Waktu</h3>
+<p>Mencari negara yang dulu mirip Indonesia sekarang dan apa yang terjadi sesudahnya, lengkap dengan ramalan 10 tahun dan catatan mana yang bisa dipercaya.</p>
+<p>Nearest neighbor, gradient boosting, data Bank Dunia</p>
+<p><a href="https://william88-coder.github.io/kembaran-waktu/">Coba demo</a><br><a href="https://github.com/William88-coder/kembaran-waktu">Lihat kode</a></p>
+</td>
+</tr>
 </table>
 
 ### Budaya
