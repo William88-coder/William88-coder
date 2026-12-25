@@ -1,8 +1,8 @@
 # Halo, saya William
 
-Saya membuat proyek machine learning dengan Python tentang budaya dan ekonomi Indonesia. Semuanya bisa langsung dicoba di browser.
+Saya membuat proyek machine learning dengan Python tentang budaya dan ekonomi Indonesia. Proyek ekonomi dan budaya di bawah bisa langsung dicoba di browser.
 
-*Machine learning projects in Python, about Indonesian culture and economics. Each one runs live in your browser.*
+*Machine learning projects in Python, about Indonesian culture and economics. The economics and culture projects run live in your browser.*
 
 ### Ekonomi
 
@@ -16,11 +16,11 @@ Saya membuat proyek machine learning dengan Python tentang budaya dan ekonomi In
 <p><a href="https://william88-coder.github.io/warung-sebelah/">Coba demo</a><br><a href="https://github.com/William88-coder/warung-sebelah">Lihat kode</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://william88-coder.github.io/sidik-jari-emiten/"><img src="gambar/sidik-jari-emiten.jpg" alt="Demo Sidik Jari Emiten: rasio keuangan perusahaan digambar sebagai sidik jari"></a>
-<h3>Sidik Jari Emiten</h3>
-<p>Mengenali 47% dari 804 perusahaan di Bursa Efek Indonesia setahun kemudian, hanya dari delapan rasio keuangannya. Tebakan acak: 0,1%.</p>
-<p>Metric learning, scikit-learn, pandas</p>
-<p><a href="https://william88-coder.github.io/sidik-jari-emiten/">Coba demo</a><br><a href="https://github.com/William88-coder/sidik-jari-emiten">Lihat kode</a></p>
+<a href="https://william88-coder.github.io/saringan-saham/"><img src="gambar/saringan-saham.jpg" alt="Demo Saringan Saham: saham yang lolos filter tertahan di ayakan"></a>
+<h3>Saringan Saham</h3>
+<p>Filter saham yang mengisi dirinya sendiri. Dari tiga contoh dan sepuluh jawaban, model menemukan 89% saham yang dicari investor simulasi di antara 900 saham BEI.</p>
+<p>Bayesian concept learning, active learning, NumPy</p>
+<p><a href="https://william88-coder.github.io/saringan-saham/">Coba demo</a><br><a href="https://github.com/William88-coder/saringan-saham">Lihat kode</a></p>
 </td>
 </tr>
 <tr>
@@ -68,6 +68,10 @@ Saya membuat proyek machine learning dengan Python tentang budaya dan ekonomi In
 </td>
 </tr>
 </table>
+
+### Proyek kuliah
+
+**Identifikasi penyakit padi dari gambar.** Model machine learning dengan dual-stream EfficientNet-B0 dan NLM, dibuat dengan Python. Datanya dari Kaggle, sekitar 15 GB dengan lebih dari 2.000 gambar. Kodenya sudah tidak tersimpan, jadi di sini hanya ada penjelasannya.
 
 ### Proyek lain
 
